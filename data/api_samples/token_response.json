@@ -1,0 +1,7 @@
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.SAMPLE-TOKEN-NOT-A-REAL-CREDENTIAL",
+  "token_type": "Bearer",
+  "expires_in": 3600,
+  "scope": "taxpayer.read returns.read",
+  "issued_at": "2026-01-15T08:00:00Z"
+}

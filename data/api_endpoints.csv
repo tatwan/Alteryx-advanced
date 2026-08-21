@@ -1,0 +1,6 @@
+endpoint_name,mode,url_or_path,method,page_param,notes
+taxpayer_lookup_p1,offline,api_samples/taxpayer_lookup_page1.json,GET,1,Local sample response - no connectivity required
+taxpayer_lookup_p2,offline,api_samples/taxpayer_lookup_page2.json,GET,2,Local sample response - no connectivity required
+taxpayer_lookup_p3,offline,api_samples/taxpayer_lookup_page3.json,GET,3,Local sample response - no connectivity required
+fx_rates_live,live,https://open.er-api.com/v6/latest/USD,GET,,"Public, unauthenticated. Returns SAR = 3.75"
+fx_rates_live_sar,live,https://open.er-api.com/v6/latest/SAR,GET,,"Public, unauthenticated. SAR as base currency"

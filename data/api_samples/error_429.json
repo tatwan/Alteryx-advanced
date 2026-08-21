@@ -1,0 +1,9 @@
+{
+  "error": {
+    "code": "RATE_LIMITED",
+    "status": 429,
+    "message": "Request quota exceeded for this client.",
+    "retry_after_seconds": 60,
+    "correlation_id": "err-1b77de92"
+  }
+}

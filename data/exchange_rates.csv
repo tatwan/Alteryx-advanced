@@ -1,0 +1,13 @@
+currency_code,currency_name,rate_to_sar
+SAR,Saudi Riyal,1.0
+USD,US Dollar,3.75
+EUR,Euro,4.06
+GBP,Pound Sterling,4.73
+AED,UAE Dirham,1.021
+KWD,Kuwaiti Dinar,12.21
+BHD,Bahraini Dinar,9.95
+QAR,Qatari Riyal,1.03
+OMR,Omani Rial,9.74
+JPY,Japanese Yen,0.0251
+CNY,Chinese Yuan,0.517
+INR,Indian Rupee,0.0442

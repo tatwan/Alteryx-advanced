@@ -1,0 +1,1012 @@
+{
+  "meta": {
+    "page": 1,
+    "per_page": 50,
+    "total_records": 150,
+    "total_pages": 3,
+    "next_page": 2,
+    "request_id": "req-e55c90f9"
+  },
+  "data": [
+    {
+      "tin": "391158662630923",
+      "legal_name": "Nakheel Hospitality Co.",
+      "registration": {
+        "cr_number": "7193848819",
+        "date": "2020-05-20",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "MIN",
+        "sector_name_en": "Mining & Quarrying",
+        "entity_size": "Large"
+      },
+      "address": {
+        "region": "Makkah",
+        "city": "Taif",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "335576525781603",
+      "legal_name": "Watan Logistics Co.",
+      "registration": {
+        "cr_number": "7525777844",
+        "date": "2018-02-09",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "HLT",
+        "sector_name_en": "Health & Social Work",
+        "entity_size": "Micro"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Al Majma'ah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "368985449902553",
+      "legal_name": "Buraq Supplies Est.",
+      "registration": {
+        "cr_number": "4602294829",
+        "date": "2021-11-01",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "EDU",
+        "sector_name_en": "Education",
+        "entity_size": "Micro"
+      },
+      "address": {
+        "region": "Makkah",
+        "city": "Makkah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "390727172453913",
+      "legal_name": "Waha Distribution Co.",
+      "registration": {
+        "cr_number": "3122827900",
+        "date": "2020-07-05",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "TRS",
+        "sector_name_en": "Transportation & Storage",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Hail",
+        "city": "Hail",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "328528074562973",
+      "legal_name": "Muhannad Hospitality Co.",
+      "registration": {
+        "cr_number": "0796608690",
+        "date": "2020-09-11",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "ACC",
+        "sector_name_en": "Accommodation & Food Services",
+        "entity_size": "Micro"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Al Kharj",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "304523196432243",
+      "legal_name": "Safwa Hospitality Co.",
+      "registration": {
+        "cr_number": "7218931581",
+        "date": "2018-03-21",
+        "status": "Suspended"
+      },
+      "classification": {
+        "sector_code": "REA",
+        "sector_name_en": "Real Estate",
+        "entity_size": "Micro"
+      },
+      "address": {
+        "region": "Jazan",
+        "city": "Jazan",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "332807907429043",
+      "legal_name": "Najd Industries Ltd.",
+      "registration": {
+        "cr_number": "0498725004",
+        "date": "2024-01-27",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "WRT",
+        "sector_name_en": "Wholesale & Retail Trade",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Eastern Province",
+        "city": "Al Khobar",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "394095231969303",
+      "legal_name": "Buraq Engineering Co.",
+      "registration": {
+        "cr_number": "3683717254",
+        "date": "2021-05-09",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "WRT",
+        "sector_name_en": "Wholesale & Retail Trade",
+        "entity_size": "Micro"
+      },
+      "address": {
+        "region": "Qassim",
+        "city": "Unaizah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "383691243688743",
+      "legal_name": "Jazira Trading Co.",
+      "registration": {
+        "cr_number": "0035684751",
+        "date": "2022-01-17",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "TRS",
+        "sector_name_en": "Transportation & Storage",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Riyadh",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "390211221599253",
+      "legal_name": "Jazira Development Co.",
+      "registration": {
+        "cr_number": "2458154086",
+        "date": "2020-12-24",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "EDU",
+        "sector_name_en": "Education",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Asir",
+        "city": "Khamis Mushait",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "372287305536253",
+      "legal_name": "Mustaqbal Logistics Co.",
+      "registration": {
+        "cr_number": "5366072007",
+        "date": "2020-06-19",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "EDU",
+        "sector_name_en": "Education",
+        "entity_size": "Medium"
+      },
+      "address": {
+        "region": "Qassim",
+        "city": "Buraydah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "347709972389833",
+      "legal_name": "Zahra Supplies Est.",
+      "registration": {
+        "cr_number": "6255548080",
+        "date": "2019-10-28",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "TRS",
+        "sector_name_en": "Transportation & Storage",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Al Majma'ah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "345354951195473",
+      "legal_name": "Tamimi Contracting Est.",
+      "registration": {
+        "cr_number": "2488173242",
+        "date": "2018-01-27",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "FIN",
+        "sector_name_en": "Financial Services",
+        "entity_size": "Medium"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Al Kharj",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "317107033166153",
+      "legal_name": "Anaqa Hospitality Co.",
+      "registration": {
+        "cr_number": "3806684354",
+        "date": "2021-05-15",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "PRO",
+        "sector_name_en": "Professional Services",
+        "entity_size": "Medium"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Al Kharj",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "317475289809593",
+      "legal_name": "Durrat Hospitality Co.",
+      "registration": {
+        "cr_number": "4234985294",
+        "date": "2019-12-30",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "EDU",
+        "sector_name_en": "Education",
+        "entity_size": "Medium"
+      },
+      "address": {
+        "region": "Eastern Province",
+        "city": "Al Khobar",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "358985874199583",
+      "legal_name": "Jazira Services Co.",
+      "registration": {
+        "cr_number": "9297574283",
+        "date": "2023-12-05",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "UTL",
+        "sector_name_en": "Utilities",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Makkah",
+        "city": "Taif",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "305022272129643",
+      "legal_name": "Hilal Logistics Co.",
+      "registration": {
+        "cr_number": "9425023404",
+        "date": "2018-10-18",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "TRS",
+        "sector_name_en": "Transportation & Storage",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Jazan",
+        "city": "Jazan",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "380577637552103",
+      "legal_name": "Jazira Holding Co.",
+      "registration": {
+        "cr_number": "1629060494",
+        "date": "2019-07-28",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "MFG",
+        "sector_name_en": "Manufacturing",
+        "entity_size": "Medium"
+      },
+      "address": {
+        "region": "Tabuk",
+        "city": "Tabuk",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "382879575930333",
+      "legal_name": "Sahara Distribution Co.",
+      "registration": {
+        "cr_number": "8045966418",
+        "date": "2022-11-09",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "UTL",
+        "sector_name_en": "Utilities",
+        "entity_size": "Micro"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Al Kharj",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "390223983008983",
+      "legal_name": "Muhannad Consulting Co.",
+      "registration": {
+        "cr_number": "1067204638",
+        "date": "2021-04-13",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "UNK",
+        "sector_name_en": "Unknown",
+        "entity_size": "Medium"
+      },
+      "address": {
+        "region": "Madinah",
+        "city": "Madinah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "332288118512993",
+      "legal_name": "Ibtikar Hospitality Co.",
+      "registration": {
+        "cr_number": "7974717595",
+        "date": "2020-12-15",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "UTL",
+        "sector_name_en": "Utilities",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Eastern Province",
+        "city": "Al Ahsa",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "346389850213333",
+      "legal_name": "Nahda Holding Co.",
+      "registration": {
+        "cr_number": "6346167500",
+        "date": "2024-05-02",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "PRO",
+        "sector_name_en": "Professional Services",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Northern Borders",
+        "city": "Arar",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "394034142526493",
+      "legal_name": "Najd Consulting Co.",
+      "registration": {
+        "cr_number": "8570513828",
+        "date": "2021-02-12",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "WRT",
+        "sector_name_en": "Wholesale & Retail Trade",
+        "entity_size": "Medium"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Al Majma'ah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "324303502022223",
+      "legal_name": "Mawarid Industries Ltd.",
+      "registration": {
+        "cr_number": "2549699681",
+        "date": "2022-04-23",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "FIN",
+        "sector_name_en": "Financial Services",
+        "entity_size": "Large"
+      },
+      "address": {
+        "region": "Eastern Province",
+        "city": "Dammam",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "352630086658243",
+      "legal_name": "Tuwaiq Development Co.",
+      "registration": {
+        "cr_number": "3766656115",
+        "date": "2022-11-27",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "PRO",
+        "sector_name_en": "Professional Services",
+        "entity_size": "Micro"
+      },
+      "address": {
+        "region": "Jazan",
+        "city": "Jazan",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "356794175461083",
+      "legal_name": "Riyada Engineering Co.",
+      "registration": {
+        "cr_number": "4840916519",
+        "date": "2020-12-02",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "FIN",
+        "sector_name_en": "Financial Services",
+        "entity_size": "Micro"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Al Kharj",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "360735692820143",
+      "legal_name": "Buraq Consulting Co.",
+      "registration": {
+        "cr_number": "7102893456",
+        "date": "2021-12-28",
+        "status": "Suspended"
+      },
+      "classification": {
+        "sector_code": "FIN",
+        "sector_name_en": "Financial Services",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Makkah",
+        "city": "Jeddah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "393574834286243",
+      "legal_name": "Nahda Logistics Co.",
+      "registration": {
+        "cr_number": "2087838070",
+        "date": "2021-05-04",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "FIN",
+        "sector_name_en": "Financial Services",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Eastern Province",
+        "city": "Al Ahsa",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "387620315032373",
+      "legal_name": "Arabian Trading Co.",
+      "registration": {
+        "cr_number": "5004695511",
+        "date": "2018-07-15",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "UNK",
+        "sector_name_en": "Unknown",
+        "entity_size": "Micro"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Al Majma'ah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "350221244938973",
+      "legal_name": "Arabian Distribution Co.",
+      "registration": {
+        "cr_number": "9513157439",
+        "date": "2023-07-12",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "MFG",
+        "sector_name_en": "Manufacturing",
+        "entity_size": "Micro"
+      },
+      "address": {
+        "region": "Qassim",
+        "city": "Unaizah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "364038947699133",
+      "legal_name": "Bawadi Trading Co.",
+      "registration": {
+        "cr_number": "4676791643",
+        "date": "2019-08-14",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "WRT",
+        "sector_name_en": "Wholesale & Retail Trade",
+        "entity_size": "Large"
+      },
+      "address": {
+        "region": "Madinah",
+        "city": "Madinah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "314965146134173",
+      "legal_name": "Nakheel Trading Co.",
+      "registration": {
+        "cr_number": "5438561362",
+        "date": "2021-05-05",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "MFG",
+        "sector_name_en": "Manufacturing",
+        "entity_size": "Medium"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Al Majma'ah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "325406779575813",
+      "legal_name": "Qimam Services Co.",
+      "registration": {
+        "cr_number": "0057535596",
+        "date": "2024-06-26",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "HLT",
+        "sector_name_en": "Health & Social Work",
+        "entity_size": "Micro"
+      },
+      "address": {
+        "region": "Makkah",
+        "city": "Makkah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "350332803978323",
+      "legal_name": "Zahra Trading Co.",
+      "registration": {
+        "cr_number": "7071159856",
+        "date": "2018-09-15",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "ICT",
+        "sector_name_en": "Information & Communication",
+        "entity_size": "Large"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Al Majma'ah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "302828417706483",
+      "legal_name": "Najd Hospitality Co.",
+      "registration": {
+        "cr_number": "6105443004",
+        "date": "2020-07-07",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "MIN",
+        "sector_name_en": "Mining & Quarrying",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Eastern Province",
+        "city": "Jubail",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "316098579203283",
+      "legal_name": "Tamimi Logistics Co.",
+      "registration": {
+        "cr_number": "3229652890",
+        "date": "2020-01-10",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "HLT",
+        "sector_name_en": "Health & Social Work",
+        "entity_size": "Medium"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Al Majma'ah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "350455385541593",
+      "legal_name": "Muhannad Distribution Co.",
+      "registration": {
+        "cr_number": "5215603638",
+        "date": "2018-07-31",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "FIN",
+        "sector_name_en": "Financial Services",
+        "entity_size": "Medium"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Riyadh",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "322336182081153",
+      "legal_name": "Najd Supplies Est.",
+      "registration": {
+        "cr_number": "6971576783",
+        "date": "2019-06-25",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "REA",
+        "sector_name_en": "Real Estate",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Makkah",
+        "city": "Makkah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "386007065512573",
+      "legal_name": "Tharwa Hospitality Co.",
+      "registration": {
+        "cr_number": "6763122824",
+        "date": "2021-11-03",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "WRT",
+        "sector_name_en": "Wholesale & Retail Trade",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Makkah",
+        "city": "Taif",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "398595383571483",
+      "legal_name": "Jazira Hospitality Co.",
+      "registration": {
+        "cr_number": "9696130031",
+        "date": "2020-07-12",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "AGR",
+        "sector_name_en": "Agriculture & Fishing",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Riyadh",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "387290131998393",
+      "legal_name": "Anaqa Real Estate Co.",
+      "registration": {
+        "cr_number": "5006218668",
+        "date": "2019-01-03",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "WRT",
+        "sector_name_en": "Wholesale & Retail Trade",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Makkah",
+        "city": "Taif",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "336702869838923",
+      "legal_name": "Nahda Hospitality Co.",
+      "registration": {
+        "cr_number": "8472969591",
+        "date": "2019-11-29",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "MIN",
+        "sector_name_en": "Mining & Quarrying",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Eastern Province",
+        "city": "Al Khobar",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "320168080248683",
+      "legal_name": "Bawadi Consulting Co.",
+      "registration": {
+        "cr_number": "1440926975",
+        "date": "2021-02-09",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "PRO",
+        "sector_name_en": "Professional Services",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Hail",
+        "city": "Hail",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "380459793445723",
+      "legal_name": "Rawabi Contracting Est.",
+      "registration": {
+        "cr_number": "7995017459",
+        "date": "2020-07-13",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "ICT",
+        "sector_name_en": "Information & Communication",
+        "entity_size": "Micro"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Riyadh",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "353075750062563",
+      "legal_name": "Rawabi Distribution Co.",
+      "registration": {
+        "cr_number": "0854966563",
+        "date": "2023-09-21",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "HLT",
+        "sector_name_en": "Health & Social Work",
+        "entity_size": "Medium"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Riyadh",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "383456944081663",
+      "legal_name": "Anaqa Engineering Co.",
+      "registration": {
+        "cr_number": "7694139956",
+        "date": "2018-10-02",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "FIN",
+        "sector_name_en": "Financial Services",
+        "entity_size": "Micro"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Al Majma'ah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "357526412052093",
+      "legal_name": "Nakheel Supplies Est.",
+      "registration": {
+        "cr_number": "0099587561",
+        "date": "2018-12-26",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "HLT",
+        "sector_name_en": "Health & Social Work",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Asir",
+        "city": "Abha",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "322984409829063",
+      "legal_name": "Safwa Development Co.",
+      "registration": {
+        "cr_number": "0064734691",
+        "date": "2020-12-07",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "REA",
+        "sector_name_en": "Real Estate",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Riyadh",
+        "city": "Al Majma'ah",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "363020228444963",
+      "legal_name": "Tamimi Consulting Co.",
+      "registration": {
+        "cr_number": "7605813111",
+        "date": "2021-05-23",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "WRT",
+        "sector_name_en": "Wholesale & Retail Trade",
+        "entity_size": "Small"
+      },
+      "address": {
+        "region": "Eastern Province",
+        "city": "Dammam",
+        "country": "SA"
+      },
+      "vat_group": null
+    },
+    {
+      "tin": "392277194276273",
+      "legal_name": "Najd Industries Ltd.",
+      "registration": {
+        "cr_number": "8127095227",
+        "date": "2020-01-27",
+        "status": "Active"
+      },
+      "classification": {
+        "sector_code": "EDU",
+        "sector_name_en": "Education",
+        "entity_size": "Medium"
+      },
+      "address": {
+        "region": "Asir",
+        "city": "Khamis Mushait",
+        "country": "SA"
+      },
+      "vat_group": null
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "error": {
+    "code": "UNAUTHORIZED",
+    "status": 401,
+    "message": "Access token is missing, malformed or expired.",
+    "correlation_id": "err-8f21c0a4"
+  }
+}

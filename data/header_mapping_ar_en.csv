@@ -1,0 +1,9 @@
+﻿source_header_ar,target_header_en
+الرقم الضريبي,tin
+اسم المنشأة,legal_name
+المنطقة,region
+المدينة,city
+حجم المنشأة,entity_size
+الحالة,registry_status
+تاريخ التسجيل,registration_date
+صافي ضريبة القيمة المضافة,net_vat_due
