@@ -1,7 +1,7 @@
 # Alteryx Designer — Advanced
 
-A two-day, hands-on Alteryx Designer course for the Finance Department of the
-Zakat, Tax and Customs Authority (ZATCA).
+A two-day, hands-on Alteryx Designer course for the Finance and Tax
+Operations Department of a National Tax Authority.
 
 It continues directly from the Intermediate course: everything built there by
 hand is industrialised here into reusable, deployable components.

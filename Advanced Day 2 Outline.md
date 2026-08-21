@@ -2,7 +2,7 @@
 
 ## Day 2: Iteration, Apps, Integration and Handover
 
-**Audience:** Finance Department, Zakat, Tax and Customs Authority (ZATCA)
+**Audience:** Finance & Tax Operations Department, Tax Authority
 **Duration:** 6 hours 45 minutes (excluding breaks)
 **Prerequisite:** Advanced Day 1, and the macro library you built:
 `Repair Mixed Dates.yxmc`, `Load Monthly Extract.yxmc`, `Regional Brief.yxmc`.
@@ -463,7 +463,7 @@ possible, then use the tools you already know.**
 
 ### Why XML matters here specifically
 
-ZATCA's e-invoicing programme (Fatoora) mandates **UBL 2.1 XML**. Standard tax
+National e-invoicing regulations mandate **UBL 2.1 XML**. Standard tax
 invoices are cleared with the Authority before issuance; simplified invoices are
 reported within 24 hours. Each compliant invoice carries a cryptographic stamp
 and a QR code encoding the seller's VAT number, the invoice date, the total, the
@@ -1072,7 +1072,7 @@ scheduled run:
 > 5. Package your macro library as a single `.yxi` containing all four macros:
 >
 >    ```
->    ZATCA_VAT_Tools\
+>    VAT_Compliance_Tools\
 >        Config.xml
 >        icon.png
 >        RepairMixedDates\
@@ -1083,7 +1083,7 @@ scheduled run:
 >
 >    Compress the **contents**, rename to `.yxi`.
 > 6. **Options > Export Workflow** on the app. Tick the assets. Save
->    `<COURSE>\output\zatca_vat_pack_advanced.yxzp`.
+>    `<COURSE>\output\vat_compliance_pack_advanced.yxzp`.
 > 7. Write a one-page handover note answering the five questions above.
 > 8. **Swap with a colleague.** Install their `.yxi`, open their `.yxzp`, and run
 >    it without asking them anything.

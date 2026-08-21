@@ -2,7 +2,7 @@
 
 ## Day 1: Architecture, Dynamic Design and Macros
 
-**Audience:** Finance Department, Zakat, Tax and Customs Authority (ZATCA)
+**Audience:** Finance & Tax Operations Department, Tax Authority
 **Duration:** 6 hours (excluding breaks)
 **Prerequisite:** Intermediate cohort, or equivalent working experience with
 Join, Union, Summarize, Multi-Row Formula, Transpose, Cross Tab and the
@@ -35,7 +35,7 @@ stop and ask.
 ### Before you start
 
 1. Copy the course folder locally. `<COURSE>` means your own path, for example
-   `C:\ZATCA_Alteryx_Advanced`.
+   `C:\Alteryx_Advanced`.
 2. Confirm you can see:
    - `<COURSE>\data\` — the Advanced data pack
    - `<COURSE>\data\prebuilt\` — Intermediate outputs, in case yours are missing
@@ -255,7 +255,7 @@ Performance Profiling checkboxes.*
 
 ## Discussion — five minutes
 
-Where in your real ZATCA workflows does a large file get read more than once?
+Where in your real production workflows does a large file get read more than once?
 That is your first `.yxdb` staging candidate.
 
 ---
@@ -681,7 +681,7 @@ improves, everyone wants it. That is a macro.
 
 ## Discussion — five minutes
 
-Name three more macro candidates in your own ZATCA workflows. For each, answer
+Name three more macro candidates in your own day-to-day workflows. For each, answer
 the three questions from the top of this module. Expect at least one to fail
 question 3 — that one is a pattern, not a tool.
 

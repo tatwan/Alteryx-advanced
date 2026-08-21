@@ -1,4 +1,4 @@
-# ZATCA Alteryx Advanced — Data Pack
+# Alteryx Advanced — Data Pack
 
 Synthetic data for the two-day Advanced Alteryx Designer course. No real
 taxpayer data. Built on the same case study as the Intermediate cohort, so the
@@ -106,7 +106,7 @@ order.
 
 ## `ubl_invoices\` — UBL 2.1 e-invoices
 
-8 XML files modelled on ZATCA Fatoora standard and simplified tax invoices.
+8 XML files modelled on standard and simplified UBL 2.1 tax invoices.
 
 | Measure | Value |
 |---|---|
